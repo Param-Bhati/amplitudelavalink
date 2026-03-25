@@ -1,0 +1,25 @@
+server:
+  port: 2333
+  address: 0.0.0.0
+
+lavalink:
+  server:
+    password: "beats_password"
+    sources:
+      youtube: false        # DISABLE built-in
+      bandcamp: false
+      soundcloud: false
+      http: false
+      local: false
+    bufferDurationMs: 400
+    frameBufferDurationMs: 5000
+    trackStuckThresholdMs: 10000
+    useSeekGhosting: true
+    youtubePlaylistLoadLimit: 500
+
+plugins: []
+
+logging:
+  level:
+    root: INFO
+    lavalink: INFO
